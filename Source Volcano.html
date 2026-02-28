@@ -1,0 +1,208 @@
+<html>
+	<head>
+		<title> Volcano </title>
+		<link rel="icon" type="image/png" href="Logo.png">
+		<style>
+			* {
+				box-sizing: border-box;
+				margin: 0;
+				padding: 0;
+			}
+
+			body {
+				font-family: Arial, sans-serif;
+			}
+			
+			ul {
+				list-style-type: none;
+				padding: 0;
+			}
+
+			li {
+				margin: 15px 0;
+				line-height: 1.6;
+				text-align: center;
+			}
+			
+			.nav {
+				position: fixed;
+				top: 0;
+				left: 0;
+				width: 100%;
+				background: black;
+				color: white;
+				padding: 15px 40px;
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				z-index: 1000;
+			}
+
+			.logo {
+				display: flex;
+				align-items: center; 
+				gap: 10px; 
+				font-size: 20px;
+				font-weight: bold;
+			}
+			
+			.logo img {
+				height: 40px;
+				width: auto;
+				object-fit: contain;
+				justify-content: center;
+				align-items: center;
+			}
+
+			.nav-menu {
+				list-style: none;
+				display: flex;
+				gap: 30px;
+			}
+
+			.nav-menu li {
+				position: relative;
+			}
+
+			.nav-menu li a {
+				text-decoration: none;
+				color: white;
+				font-weight: bold;
+				font-size: 16px;
+				transition: color 0.3s ease;
+				padding: 5px 0;
+			}
+
+			.nav-menu li a:hover {
+				color: #ff0505;
+			}
+
+			.nav-menu li::after {
+				content: "";
+				position: absolute;
+				left: 0;
+				bottom: 0;
+				width: 0%;
+				height: 3px;
+				background-color: #ff0505;
+				transition: width 0.3s ease;
+			}
+
+			.nav-menu li:hover::after {
+				width: 100%;
+			}
+
+			.container {
+				padding: 100px 20px 20px; /* top padding = tinggi navbar + margin */
+				max-width: 1200px;
+				margin: 0 auto;
+			}
+
+			.card {
+				background-color: #f5f5f5;
+				border-radius: 8px;
+				padding: 20px;
+				margin-bottom: 20px;
+				box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+				text-align: justify;
+			}
+			
+			.src { 
+				font-weight: bold;
+			}
+			.src a {
+				text-decoration: none;
+				background-color: #ffb015;
+				color: black;
+				padding: 8px 15px;
+				border-radius: 8px;
+			}
+			
+			.src a:hover { 
+				color: #ff6a15;
+			}
+			
+			.footer {
+				background: linear-gradient(to right, #1e2228, #2c3036);
+				color: white;
+				padding: 20px 40px;
+				margin-top: 50px;
+			}
+			
+			.footer-container {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				flex-wrap: wrap;
+			}
+			
+			.footer-right a {
+				color: white;
+				text-decoration: none;
+				margin-left: 25px;
+				transition: 0.3s ease;
+			}
+			
+			.footer-right a:hover {
+			  color: #927dff;
+			}
+		</style>
+	</head>
+	<body>
+		<nav class = "nav">
+			<div class = "logo"> 
+				<img src = "Semeru Eruption.webp">
+				VOLCANO
+			</div>
+			<div class = "button">
+				<ul class = "nav-menu">
+					<li><a href = "index.html"> HOME </a></li>
+					<li><a href = "Fun Fact Letusan Gunung Berapi Indonesia.html"> FUN FACT </a></li>
+					<li><a href = "Data Letusan Gunung Berapi Indonesia.html"> DATA VOLCANO ERUPTION</a></li>
+					<li><a href = "Data Chart Letusan Gunung Berapi Indonesia.html"> CHART VOLCANO ERUPTION</a></li>
+					<li><a href = "#"> SOURCE </a></li>
+				</ul>
+			</div>
+		</nav>
+		<div class="container">
+			<div class="card">
+				<div class = "src">
+					<h2 align = "center">SOURCE:</h2>
+					<br><br>
+					<p>
+						<ul>
+							<li><a href = "https://www.britannica.com/science/volcano" target = "blank"> Britannica </a></li>
+							<li><a href = "https://gontornews.com/gunung-semeru-meletus-19-kali" target = "blank"> Gontornews </a></li>
+							<li><a href = "https://regional.kompas.com/read/2019/03/19/14174821/gunung-bromo-meletus-28-kali-terjadi-hujan-abu?" target = "blank"> Kompas.com </a></li>
+							<li><a href = "https://www.wartabromo.com/2020/10/30/combor-limbah-kedelai-yang-masih-bernilai/" target = "blank"> WartaBromo </a></li>
+							<li><a href = "https://www.antaranews.com/berita/1155799/kronologi-letusan-gunung-merapi?" target = "blank"> AntaraNews </a></li>
+							<li><a href = "https://news.detik.com/berita-jawa-tengah/d-5062687/merapi-15-kali-erupsi-sejak-2019-bpptkg-letusan-eksplosif-sering-terjadi?" target = "blank"> DetikNews </a></li>
+							<li><a href = "https://www.esdm.go.id/id/media-center/arsip-berita/kejadian-letusan-gunung-merapi-tanggal-17-november-2019-pukul-1046-wib-masyarakat-diimbau-tidak-panik?" target = "blank"> Kementerian ESDM </a></li>
+							<li><a href = "https://databoks.katadata.co.id/lingkungan/statistik/9432be449f2b2e5/erupsi-gunung-merapi-jadi-yang-ke-28-sepanjang-2020?" target = "blank"> Databoks </a></li>
+							<li><a href = "https://content.bmkg.go.id/wp-content/uploads/Informasi-Debu-Vulkanik-Pada-Operasi-Penerbangan-di-Indonesia-Tahun-2020.pdf?" target = "blank"> content.bmkg.co.id </a></li>
+							<li><a href = "https://www.ngopibareng.id/read/gunung-semeru-alami-dua-kali-letusan-2963797?" target = "blank"> Ngopibareng </a></li>
+							<li><a href = "https://en.wikipedia.org/wiki/2021_Semeru_eruption?" target = "blank"> Wikipedia </a></li>
+							<li><a href = "https://perpustakaan.bnpb.go.id/inlislite/uploaded_files/temporary/DigitalCollection/NDk1MGRjMjIwNGZiNjg0NTY1OTk3N2Y5NjM4ODJhZGYxYThiZmM5NA%3D%3D.pdf?" target = "blank"> Perpustakaan.bnpb.go.id </a></li>
+							<li><a href = "https://www.inilah.com/gunung-berapi-yang-masih-aktif-di-indonesia?" target = "blank"> Inilah.com </a></li>
+							<li><a href = "https://kabarpriangan.pikiran-rakyat.com/nasional/pr-1486188779/gunung-semeru-kembali-erupsi-pvmbg-total-letusan-selama-tahun-2023-sebanyak-23-kali?" target = "blank"> Kabar Priangan </a></li>
+							<li><a href = "https://volcano.si.edu/showreport.cfm?doi=10.5479%2Fsi.GVP.BGVN202310-263250&" target = "blank"> Volcano Si Edu </a></li>
+							<li><a href = "https://geologi.esdm.go.id/media-center/press-release-erupsi-gunung-merapi-tanggal-4-maret-2024?" target = "blank"> Geologi ESDM </a></li>
+						</ul>
+					</p>
+				</div>
+			</div>
+		</div>
+		<footer class="footer">
+			<div class="footer-container">
+				<div class="footer-left">
+					© 2026 Studying Volcanoes Helps Us Understand And Reduce Natural Risks.
+				</div>
+
+				<div class="footer-right">
+					<a href="Contact Us.html">Contact Us</a>
+					<a href="Main Goal.html">Main Goal</a>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
